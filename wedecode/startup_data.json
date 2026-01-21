@@ -1,0 +1,134 @@
+{
+  "companies": [
+    {
+      "name": "FinFlow Analytics",
+      "tagline": "Real-time financial insights for modern businesses",
+      "description": "FinFlow Analytics revolutionizes financial decision-making with AI-powered real-time insights. Our platform processes millions of transactional data points to deliver actionable intelligence to CFOs and finance teams worldwide. With seamless integrations and predictive analytics, FinFlow helps businesses stay ahead of market trends.\n\nTrusted by 500+ enterprises, our solution scales from startups to Fortune 500 companies. The platform's intuitive interface ensures rapid adoption across teams while maintaining enterprise-grade security and compliance standards.",
+      "industry": "FinTech",
+      "founded_year": 2022,
+      "employee_count": 45,
+      "headquarters": "San Francisco, USA",
+      "website_url": "www.finflowanalytics.com",
+      "products": [
+        {
+          "name": "FinFlow Dashboard",
+          "description": "Comprehensive financial analytics dashboard with real-time data visualization",
+          "target_audience": "CFOs and finance teams at mid-size companies",
+          "key_features": "• Real-time cash flow tracking\n• Predictive revenue forecasting\n• Multi-currency support\n• Automated compliance reporting\n• Integration with QuickBooks, Xero, SAP",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "Risk Analyzer Pro",
+          "description": "AI-driven financial risk assessment and scenario planning tool",
+          "target_audience": "Risk managers and compliance officers",
+          "key_features": "• Machine learning risk scoring\n• Stress testing scenarios\n• Regulatory compliance automation\n• Custom risk thresholds\n• Audit trail generation",
+          "pricing_model": "Enterprise"
+        },
+        {
+          "name": "CashFlow Predictor",
+          "description": "Advanced cash flow forecasting with 95% accuracy",
+          "target_audience": "Treasury managers",
+          "key_features": "• 12-month cash flow projections\n• Accounts receivable aging\n• Vendor payment optimization\n• Working capital analytics\n• Mobile alerts",
+          "pricing_model": "Freemium"
+        }
+      ]
+    },
+    {
+      "name": "HealthSync AI",
+      "tagline": "Next-generation patient monitoring platform",
+      "description": "HealthSync AI transforms healthcare delivery through continuous patient monitoring and predictive analytics. Our platform integrates with wearables and hospital systems to provide real-time health insights to medical teams.\n\nWith FDA clearance and partnerships across 200+ hospitals, HealthSync reduces patient readmissions by 37% while improving care coordination and operational efficiency.",
+      "industry": "HealthTech",
+      "founded_year": 2021,
+      "employee_count": 120,
+      "headquarters": "Boston, USA",
+      "website_url": "www.healthsync.ai",
+      "products": [
+        {
+          "name": "VitalSync Monitor",
+          "description": "Continuous vital signs monitoring with early warning alerts",
+          "target_audience": "ICU and ward nursing staff",
+          "key_features": "• Wearable device integration\n• AI-powered deterioration detection\n• Real-time clinician notifications\n• HIPAA & GDPR compliant\n• Bedside tablet interface",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "CarePath Optimizer",
+          "description": "AI-driven patient care pathway optimization",
+          "target_audience": "Hospital administrators",
+          "key_features": "• Length-of-stay prediction\n• Resource allocation optimization\n• Readmission risk scoring\n• Staff scheduling integration\n• Cost savings analytics",
+          "pricing_model": "Enterprise"
+        },
+        {
+          "name": "TeleHealth Connect",
+          "description": "Secure virtual consultation platform",
+          "target_audience": "Primary care physicians",
+          "key_features": "• End-to-end encryption\n• EHR integration\n• Prescription e-signing\n• Patient follow-up automation\n• Billing integration",
+          "pricing_model": "Freemium"
+        },
+        {
+          "name": "HealthScore API",
+          "description": "Patient health risk scoring API for EHR systems",
+          "target_audience": "Healthcare software vendors",
+          "key_features": "• RESTful API integration\n• 50+ clinical risk models\n• Custom scoring thresholds\n• Batch processing support\n• SOC2 Type II compliant",
+          "pricing_model": "Subscription"
+        }
+      ]
+    },
+    {
+      "name": "LearnSphere Academy",
+      "tagline": "Personalized learning paths for the modern workforce",
+      "description": "LearnSphere Academy delivers adaptive learning experiences powered by AI. Our platform analyzes learner behavior to create personalized skill development paths for enterprises and professionals.\n\nServing 2M+ learners across 5,000 organizations, LearnSphere combines gamification, microlearning, and performance analytics to drive measurable business outcomes.",
+      "industry": "EdTech",
+      "founded_year": 2020,
+      "employee_count": 89,
+      "headquarters": "Austin, USA",
+      "website_url": "www.learnsphere.com",
+      "products": [
+        {
+          "name": "SkillPath AI",
+          "description": "AI-powered personalized learning recommendation engine",
+          "target_audience": "L&D managers and HR professionals",
+          "key_features": "• Skills gap analysis\n• Adaptive learning paths\n• Learning style matching\n• Progress benchmarking\n• ROI reporting",
+          "pricing_model": "Subscription"
+        }
+      ]
+    },
+    {
+      "name": "SwiftCart Commerce",
+      "tagline": "Headless commerce platform for modern brands",
+      "description": "SwiftCart Commerce empowers brands with a flexible, API-first commerce platform. Our headless architecture enables unlimited frontend customization while providing enterprise-grade backend capabilities.\n\nPowering 1,500+ DTC brands with $2B+ annual GMV processed.",
+      "industry": "E-commerce",
+      "founded_year": 2023,
+      "employee_count": 32,
+      "headquarters": "New York, USA",
+      "website_url": "www.swiftcart.com",
+      "products": [
+        {
+          "name": "SwiftCart Core",
+          "description": "Headless commerce API and CMS",
+          "target_audience": "Direct-to-consumer brands",
+          "key_features": "• GraphQL & REST APIs\n• Multi-storefront support\n• Global tax & shipping\n• Advanced inventory\n• B2B wholesale portal",
+          "pricing_model": "Subscription"
+        }
+      ]
+    },
+    {
+      "name": "Prodify Platform",
+      "tagline": "No-code automation for growing teams",
+      "description": "Prodify Platform enables non-technical teams to build powerful workflow automations without writing code. Our drag-and-drop interface connects 1,000+ apps with enterprise-grade reliability.\n\nTrusted by 10,000+ SMBs to automate repetitive tasks and scale operations.",
+      "industry": "SaaS",
+      "founded_year": 2024,
+      "employee_count": 28,
+      "headquarters": "Toronto, Canada",
+      "website_url": "www.prodify.io",
+      "products": [
+        {
+          "name": "FlowBuilder",
+          "description": "Visual workflow automation builder",
+          "target_audience": "Operations and marketing teams",
+          "key_features": "• 1000+ app integrations\n• Conditional logic\n• Real-time data sync\n• Error handling & retries\n• Team collaboration",
+          "pricing_model": "Freemium"
+        }
+      ]
+    }
+  ]
+}

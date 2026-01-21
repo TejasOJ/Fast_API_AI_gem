@@ -1,0 +1,20 @@
+version: "3.9"
+
+services:
+  api:
+    build: .
+    container_name: startup-api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./startup.db:/app/startup.db
+      - ./startup_data.json:/app/startup_data.json
+    networks:
+      - startup-network
+    restart: always
+
+networks:
+  startup-network:
+    driver: bridge
