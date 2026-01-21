@@ -22,7 +22,7 @@ Hardware Virtualization enabled in BIOS. (if not enabled)
 
 
 Create a .env.example file in the root dir and add these parameters.
-GEMINI_API_KEY="AIzaSyCgO1RTWVnGL3pzmzamDXnhnMDxP7igQzU"
+GEMINI_API_KEY="YOUR_API_KEY"
 DATABASE_URL=sqlite:///./data/startup.db (#Make changes according to your db)
 API_HOST=0.0.0.0
 API_PORT=8000
